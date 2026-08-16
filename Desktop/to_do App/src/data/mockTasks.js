@@ -1,0 +1,42 @@
+export const mockTasks = [
+  {
+    id: '1',
+    title: 'Complete React Native project',
+    description: 'Finish the To-Do application',
+    completed: false,
+    isImportant: true,
+    category: 'My Day',
+  },
+  {
+    id: '2',
+    title: 'Review PRs',
+    description: 'Check latest PRs from the team',
+    completed: true,
+    isImportant: true,
+    category: 'Tasks',
+  },
+  {
+    id: '3',
+    title: 'Buy groceries',
+    description: 'Milk, eggs, and bread',
+    completed: false,
+    isImportant: false,
+    category: 'Today',
+  },
+  {
+    id: '4',
+    title: 'Say Hello',
+    description: 'Greet the user',
+    completed: true,
+    isImportant: false,
+    category: 'Hello',
+  },
+  {
+    id: '5',
+    title: 'Planned task',
+    description: 'A planned task',
+    completed: false,
+    isImportant: false,
+    category: 'Planned',
+  },
+];
